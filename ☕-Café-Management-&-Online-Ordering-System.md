@@ -13,10 +13,58 @@ Technology : C# | ASP.NET Core MVC | Entity Framework Core | SQLite |HTML, CSS, 
 
 Purpose : Main programming language | Web application framework | Database management | Database | Frontend development | Email delivery | Order notifications | PDF generation
 
+***
+
 <!--EndFragment-->
 </body>
 </html>
 
 ### 3. Main Features
+**Customer Features**
+* Browse café products and view their details.
+* Add products to the shopping cart.
+* Increase or decrease product quantities.
+* Calculate the total order price.
+* Place orders without creating an account.
+* Receive email verification links to confirm orders.
+
+**Admin Dashboard**
+* Secure administrator login.
+* Add, edit, and delete products.
+* Upload and manage product images.
+* Manage product prices and descriptions.
+* Monitor customer orders.
+
+**Order Management & Notifications**
+* Generate customer orders.
+* Send email verification links.
+* Verify orders through time-limited confirmation links.
+* Send Telegram notifications after successful order confirmation.
+* Provide WhatsApp contact support.
+
+**PDF Menu**
+* Generate downloadable PDF menus.
+* Display product names, descriptions, and prices.
+* Support Arabic text using the Cairo font.
+
+### 4. Order Workflow
+ 
+> Customer browses the café menu
 
 
+> Adds products to the shopping cart
+
+
+> Enters contact and delivery information
+
+
+> Places the order
+
+
+> Receives an email verification link
+
+
+> Confirms the order
+
+
+> Café administrator receives a Telegram notification
