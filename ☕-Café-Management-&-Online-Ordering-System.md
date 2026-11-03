@@ -69,7 +69,7 @@ Purpose : Main programming language | Web application framework | Database manag
 
 > Café administrator receives a Telegram notification
 
-![logo](https://github.com/AbdullahAlwiAlshatry/Cafe/tree/main/wwwroot/images/1.gif)
-![menu](https://github.com/AbdullahAlwiAlshatry/Cafe/tree/main/wwwroot/images/2.png)
-![pdf style](https://github.com/AbdullahAlwiAlshatry/Cafe/tree/main/wwwroot/images/3.png)
-![order stages](https://github.com/AbdullahAlwiAlshatry/Cafe/tree/main/wwwroot/images/4.png)
+![logo](https://github.com/AbdullahAlwiAlshatry/Cafe/blob/main/wwwroot/images/1.gif)
+![menu](https://github.com/AbdullahAlwiAlshatry/Cafe/blob/main/wwwroot/images/2.png)
+![pdf style](https://github.com/AbdullahAlwiAlshatry/Cafe/blob/main/wwwroot/images/3.png)
+![order stages](https://github.com/AbdullahAlwiAlshatry/Cafe/blob/main/wwwroot/images/4.png)
