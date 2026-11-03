@@ -68,3 +68,8 @@ Purpose : Main programming language | Web application framework | Database manag
 
 
 > Café administrator receives a Telegram notification
+
+![logo](https://github.com/AbdullahAlwiAlshatry/Cafe/upload/main/wwwroot/images/1.png)
+![menu](https://github.com/AbdullahAlwiAlshatry/Cafe/upload/main/wwwroot/images/2.png)
+![pdf style](https://github.com/AbdullahAlwiAlshatry/Cafe/upload/main/wwwroot/images/3.png)
+![order stages](https://github.com/AbdullahAlwiAlshatry/Cafe/upload/main/wwwroot/images/4.png)
